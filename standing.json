@@ -5,14 +5,14 @@
     "satisfied_by": "2026-10-03-annual-form-pc-filing-2026",
     "deadline": "2027-10-03",
     "published_at": "2026-10-04T03:29:32Z",
-    "gap": -289,
+    "gap": -288,
     "history": {
       "window_days": 730,
       "evaluated": 2,
       "breaches": 0
     },
-    "evaluated_at": "2026-12-18T22:07:19Z",
-    "valid_until": "2026-12-19T22:07:19Z"
+    "evaluated_at": "2026-12-19T05:23:21Z",
+    "valid_until": "2026-12-20T05:23:21Z"
   },
   {
     "id": "ma-corp-annual-report",
@@ -20,14 +20,14 @@
     "satisfied_by": null,
     "deadline": "2026-11-01",
     "published_at": "2025-11-01T09:00:00Z",
-    "gap": 47,
+    "gap": 48,
     "history": {
       "window_days": 730,
       "evaluated": 1,
       "breaches": 0
     },
-    "evaluated_at": "2026-12-18T22:07:19Z",
-    "valid_until": "2026-12-19T22:07:19Z"
+    "evaluated_at": "2026-12-19T05:23:21Z",
+    "valid_until": "2026-12-20T05:23:21Z"
   },
   {
     "id": "ma-oml-meeting-notice",
@@ -41,8 +41,8 @@
       "evaluated": 22,
       "breaches": 2
     },
-    "evaluated_at": "2026-12-18T22:07:19Z",
-    "valid_until": "2026-12-19T22:07:19Z"
+    "evaluated_at": "2026-12-19T05:23:21Z",
+    "valid_until": "2026-12-20T05:23:21Z"
   },
   {
     "id": "ma-oml-minutes-timely",
@@ -56,7 +56,7 @@
       "evaluated": 22,
       "breaches": 7
     },
-    "evaluated_at": "2026-12-18T22:07:19Z",
-    "valid_until": "2026-12-19T22:07:19Z"
+    "evaluated_at": "2026-12-19T05:23:21Z",
+    "valid_until": "2026-12-20T05:23:21Z"
   }
 ]
